@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hyperxen — Tech Company</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg1:#0ea5e9; /* cyan */
+      --bg2:#8b5cf6; /* violet */
+      --card:#0f172a;
+      --accent:#00f0d6;
+      --glass: rgba(255,255,255,0.06);
+      --muted: rgba(255,255,255,0.7);
+    }
+    *{box-sizing:border-box}
+    body{font-family:Montserrat,system-ui,Arial,sans-serif;margin:0;background:linear-gradient(120deg,var(--bg1),var(--bg2));color:#0b1220;min-height:100vh}
+    .container{max-width:1200px;margin:36px auto;padding:20px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px}
+
+    /* card look like your brochure panels */
+    .panel{background:linear-gradient(180deg,rgba(255,255,255,0.06),rgba(255,255,255,0.02));border-radius:14px;padding:24px;box-shadow:0 10px 30px rgba(2,6,23,0.2);border:1px solid rgba(255,255,255,0.06)}
+    .brand{display:flex;align-items:center;gap:14px}
+    .logo{width:72px;height:72px;border-radius:12px;background:linear-gradient(90deg,#201a8a,#3b82f6);display:flex;align-items:center;justify-content:center;color:white;font-weight:800;font-size:28px;letter-spacing:2px}
+    .company{font-weight:800;font-size:20px}
+    .tag{font-size:12px;color:var(--muted);letter-spacing:2px}
+
+    h1.title{font-size:20px;margin:12px 0 8px}
+    p.lead{font-size:13px;line-height:1.3;color:#081226}
+
+    /* callout box */
+    .callout{background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));padding:12px;border-radius:10px;border:2px solid rgba(0,240,214,0.08);}
+    .callout h3{margin:0;font-size:14px;color:white;background:linear-gradient(90deg,#10b981,#06b6d4);display:inline-block;padding:6px 10px;border-radius:6px;font-weight:800}
+    .small{font-size:11px;color:var(--muted);margin-top:8px}
+
+    /* centre panel product showcase */
+    .center{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding:36px}
+    .hero-image{width:220px;height:220px;border-radius:16px;background:linear-gradient(180deg,#eef2ff,#e0f2fe);display:flex;align-items:center;justify-content:center;box-shadow:0 12px 30px rgba(2,6,23,0.25)}
+    .devices{display:flex;gap:12px;margin-top:18px}
+    .device{width:80px;height:56px;background:white;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:12px;color:#374151;box-shadow:0 6px 16px rgba(2,6,23,0.12)}
+
+    /* right column big logo */
+    .biglogo{display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;}
+    .biglogo .logo-large{width:140px;height:140px;border-radius:18px;background:linear-gradient(160deg,#312e81,#06b6d4);display:flex;align-items:center;justify-content:center;color:white;font-size:48px;font-weight:900}
+    .biglogo .name{margin-top:18px;font-weight:800;letter-spacing:2px}
+    .icons{display:flex;gap:10px;margin-top:16px}
+
+    footer{grid-column:1/-1;margin-top:22px;padding:18px;background:rgba(0,0,0,0.06);border-radius:10px;color:rgba(255,255,255,0.9);display:flex;align-items:center;justify-content:space-between}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:linear-gradient(90deg,#06b6d4,#06b6d4);color:#06202a;font-weight:700;text-decoration:none}
+
+    /* responsive */
+    @media (max-width:980px){.container{grid-template-columns:1fr;max-width:760px;padding:16px}footer{flex-direction:column;gap:8px}}
+
+    /* monospace block for the brochure text style */
+    .brochure-text{font-family: 'Roboto Mono', monospace;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);padding:12px;border-radius:10px;border:1px solid rgba(0,0,0,0.06);font-size:12px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <aside class="panel">
+      <div class="brand">
+        <div class="logo">H</div>
+        <div>
+          <div class="company">HYPERXEN</div>
+          <div class="tag">TECH COMPANY</div>
+        </div>
+      </div>
+
+      <div style="height:14px"></div>
+      <div class="callout">
+        <h3>✔️ WHAT YOU EXPECT, YOU WILL GET.</h3>
+        <div class="small">We are here today to talk about something fundamental: the power of the promise. Every interaction we have with a client, a partner, or even a colleague—begins with an expectation. It’s the trust they place in us; the outcome they anticipate when they invest their time, money, and belief in our work.</div>
+      </div>
+
+      <div style="height:18px"></div>
+      <div class="callout">
+        <h3>✔️ WHAT WE BUILD, WE STAND BEHIND.</h3>
+        <div class="small">Today, we focus on a core principle: the value of commitment. Every product we create and every service we provide is guided by our promise to deliver excellence. Our clients count on us not just for solutions, but for reliability.</div>
+      </div>
+
+      <div style="height:18px"></div>
+      <div class="brochure-text">
+        <strong>OUR PROMISE</strong>
+        <p style="margin:6px 0 0">Innovation without limits. Quality without compromise. Technology for everyone.</p>
+      </div>
+    </aside>
+
+    <main class="panel center">
+      <div style="text-align:center">
+        <h1 class="title">WE BUILD DIFFERENT</h1>
+        <p class="lead">Fast phones. Powerful desktops. Thoughtful components. Built to perform, engineered to inspire.</p>
+      </div>
+
+      <div class="hero-image" aria-hidden>
+        <!-- stylised robot hands + crystal (illustrative) -->
+        <svg width="160" height="160" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="8" y="8" width="144" height="144" rx="12" fill="white" opacity="0.06"/>
+          <g transform="translate(20,28)">
+            <circle cx="60" cy="36" r="18" fill="#06b6d4" opacity="0.9"/>
+            <rect x="10" y="76" width="100" height="18" rx="6" fill="#eef2ff" opacity="0.9"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="devices" role="group" aria-label="products">
+        <div class="device">Desktop</div>
+        <div class="device">Laptop</div>
+        <div class="device">Phone</div>
+        <div class="device">Board</div>
+      </div>
+
+      <div style="margin-top:22px;display:flex;gap:12px;align-items:center">
+        <a class="btn" href="#contact">Contact Sales</a>
+        <a style="text-decoration:none;color:rgba(0,0,0,0.6);font-weight:700;padding:10px 12px;border-radius:10px;background:transparent;border:1px solid rgba(255,255,255,0.04)" href="#">See Products</a>
+      </div>
+    </main>
+
+    <aside class="panel biglogo">
+      <div class="logo-large">HX</div>
+      <div class="name">HYPERXEN</div>
+      <div class="tag">TECH COMPANY</div>
+      <div class="icons">
+        <div style="width:40px;height:40px;background:rgba(255,255,255,0.04);border-radius:8px;display:flex;align-items:center;justify-content:center">🔒</div>
+        <div style="width:40px;height:40px;background:rgba(255,255,255,0.04);border-radius:8px;display:flex;align-items:center;justify-content:center">📦</div>
+        <div style="width:40px;height:40px;background:rgba(255,255,255,0.04);border-radius:8px;display:flex;align-items:center;justify-content:center">🌐</div>
+      </div>
+
+      <div style="margin-top:20px;font-size:13px;color:var(--muted);text-align:center;padding:0 8px">From handcrafted gaming rigs to sleek mobile devices — engineered for speed, reliability, and stunning design.</div>
+    </aside>
+
+    <footer>
+      <div>
+        © <strong>HYPERXEN</strong> — Built with care. 
+      </div>
+      <div style="display:flex;gap:12px;align-items:center">
+        <a href="#" style="color:inherit;text-decoration:none;font-weight:700">Privacy</a>
+        <a href="#contact" class="btn" style="background:linear-gradient(90deg,#06b6d4,#8b5cf6);color:#041021">Get in touch</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
